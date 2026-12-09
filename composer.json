@@ -1,0 +1,10 @@
+{
+    "name": "zycdut/token_refresh",
+    "type": "roundcube-plugin",
+    "description": "Refreshes the login form's request token before submitting, so a login page left open no longer fails with \"Invalid request! No data was saved.\"",
+    "license": "GPL-3.0-or-later",
+    "require": {
+        "php": ">=7.3",
+        "roundcube/plugin-installer": ">=0.1.3"
+    }
+}
